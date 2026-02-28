@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My CSS Practice</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <!--fixed-->
+    <div class="position-fixed"> 
+        <a href="https://www.youtube.com/shorts/52jCPvo59QQ" class="position-fixed" target="_blank">
+            <span class="box-text">Fixed </span>
+        </a>
+    </div>
+
+    <div class="container"><!--main div-->
+        <!--header-->
+            <header class="section">
+                <h1>CSS Layout Practice Page</h1>
+                <p>Practice CSS Grid, Flexbox, Positioning, Media Queries, and More!</p>
+            </header>
+        
+            <!--grid-->
+            <section class="section">
+                <h2 class="section-title">🔲CSS Grid Practice</h2>
+                <h3>Basic Grid (Auto-fit & Minmax)</h3>
+                <!--basic grid-->
+                 <div class="grid-container">
+                    <div class="demo-item">Grid Item 1</div>
+                    <div class="demo-item">Grid Item 2</div>
+                    <div class="demo-item">Grid Item 3</div>
+                    <div class="demo-item">Grid Item 4</div>
+                    <div class="demo-item">Grid Item 5</div>
+                    <div class="demo-item">Grid Item 6</div>
+                </div>
+                <h3>Advanced Grid Layout</h3>
+                <!--advanced grid-->
+                <div class="advanced-grid">
+                    <div class="demo-item grid-item1" >Header (spans 3 columns)</div>
+                    <div class="demo-item grid-item2" >Sidebar</div>
+                    <div class="demo-item grid-item3" >Main Content</div>
+                    <div class="demo-item grid-item4" >Ads</div>
+                    <div class="demo-item grid-item5" >Footer Left</div>
+                    <div class="demo-item grid-item6" >Footer Right</div>
+                </div>
+            </section>
+
+            <!--flexbox-->
+            <section class="section">
+                <h2 class="section-title">📦Flexbox Practice</h2>
+                <!--flex-container-->
+                <h3>Flexible Items</h3>
+                <div class="flex-container">
+                    <div class="demo-item flex-item">Flex Item 1</div>
+                    <div class="demo-item flex-item">Flex Item 2</div>
+                    <div class="demo-item flex-item">Flex Item 3</div>
+                </div>
+                <!--flex-direction-->
+                <h3>Flex Direction & Alignment</h3>
+                <div class="flex-direction">
+                    <div class="demo-item">Left</div>
+                    <div class="demo-item">Center</div>
+                    <div class="demo-item">Right</div>
+                </div>
+                <!--flex-column-->
+                <div class="flex-column">
+                    <div class="demo-item">Column Item 1</div>
+                    <div class="demo-item">Column Item 2</div>
+                    <div class="demo-item">Column Item 3</div>
+                </div>
+            </section>
+
+            <!--positioning-->
+            <section class="section">
+                <h2 class="section-title"> 📍Position Practice</h2>
+
+                <!--sticky header-->
+                <div class="position-sticky demo-item">
+                    Sticky Header (scroll to see effect)
+                </div>
+                <!--position container-->
+                <div class="position-container">
+                    <div class="demo-item">Relative Container</div>
+                    <div class="demo-item position-absolute">Absolute Position</div>       
+                </div>
+                <p>Notice the fixed position element in the bottom-right corner!</p>
+            </section>
+
+            <!--table-->
+            <section class="section">
+                <h2 class="section-title">📊 Table Practice</h2>
+                <h3>Styled Data Table</h3>
+                <div class="table-container">
+                    <table class="styled-table">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Position</th>
+                                <th>Department</th>
+                                <th>Salary</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!--1st row-->
+                            <tr>
+                                <td>John Doe</td>
+                                <td>Frontend Developer</td>
+                                <td>Engineering</td>
+                                <td>$75,000</td>
+                                <td>Active</td>
+                            </tr>
+                            <!--2nd row-->
+                            <tr>
+                                <td>Jane Smith</td>
+                                <td>UX Designer</td>
+                                <td>Design</td>
+                                <td>$68,000</td>
+                                <td>Active</td>
+                            </tr>
+                            <!--3rd row-->
+                            <tr>
+                                <td>Mike Johnson</td>
+                                <td>Backend Developer</td>
+                                <td>Engineering</td>
+                                <td>$80,000</td>
+                                <td>On Leave</td>
+                            </tr>
+                            <!--4th row-->
+                            <tr>
+                                <td>Sarah Wilson</td>
+                                <td>Product Manager</td>
+                                <td>Product</td>
+                                <td>$90,000</td>
+                                <td>Active</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <h3>Responsive Card Layout (Alternative to Tables)</h3>
+                <div class="responsive-table">
+                    <div class="table-card">
+                        <h4>John Doe</h4>
+                        <p><strong>Position:</strong> Frontend Developer</p>
+                        <p><strong>Department: </strong>Engineering</p>
+                        <p><strong>Salary:</strong> $75,000</p>
+                    </div>
+                    <div class="table-card">
+                        <h4>Jane Smith</h4>
+                        <p><strong>Position:</strong>UX Designer</p>
+                        <p><strong>Department: </strong> Design</p>
+                        <p><strong>Salary:</strong> $68,000</p>
+                    </div>
+                    <div class="table-card">
+                        <h4>Mike Johnson</h4>
+                        <p><strong>Position:</strong> Backend Developer</p>
+                        <p><strong>Department: </strong> Engineering</p>
+                        <p><strong>Salary:</strong> $80,000</p>
+                    </div>
+                </div>
+            </section>
+
+
+            <!--form-->
+            <section class="section">
+                <h2 class="section-title">📝Form & Input Practice</h2>
+                <div class="form-container">
+                  <div class="form-grid">
+
+                    <!--text-inputs-->
+                    <div>
+                        <h3 >Text Inputs</h3>
+                        <!--name-->
+                        <div class="input-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" name="name" id="name" class="styled-input" placeholder="Enter your fullname">
+                        </div>
+                        <!--mail-->
+                        <div class="input-group">
+                            <label for="email">Email</label>
+                            <input type="email" name="email" id="email" class="styled-input input-success" placeholder="your@gmail.com" value="john.doe@gmail.com">
+                        </div>
+                        <!--password-->
+                        <div class="input-group">
+                            <label for="password">Password</label>
+                            <input type="password" name="password" placeholder="Enter your password" id="password" class="styled-input input-error">
+                        </div>
+                        <!--number-->
+                        <div class="input-group">
+                            <label for="number">Number</label>
+                            <input type="number" name="number" id="number" class="styled-input" placeholder="+1 (555) 123-4567">
+                        </div>
+                    </div>
+
+                    <!--select options-->
+                    <div>
+                        <h3>Select & Options</h3>
+                        <div class="input-group">
+                            <label for="country"> Country</label>
+                            <select name="country" id="country" class="styled-select">
+                                <option value="" disabled selected >Select Country</option>
+                                <option value="us">United States</option>
+                                <option value="cn">Canada</option>
+                                <option value="uk">United Kingdom</option>
+                                <option value="de">Germany</option>
+                                <option value="fr">France</option> 
+                            </select>
+                        </div>
+                        <!--contact method-->
+                        <div class="input-group">
+                            <label for="">Preferred Contact Method</label>
+                            <div class="radio-group">
+                                <div class="radio-item">
+                                    <input type="radio" value="Email" id="email-contact" class="styled-radio" name="contact">
+                                    <label for="email-contact">Email</label>
+                                </div>
+
+                                <div class="radio-item">
+                                     <input type="radio" value="phone" id="phone-contact" class="styled-radio" name="contact">
+                                    <label for="phone-contact">Phone</label>
+                                </div>
+
+                                <div class="radio-item">
+                                     <input type="radio" value="sms" id="sms-contact" class="styled-radio" name="contact">
+                                    <label for="sms-contact">SMS</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!--checkbox-->
+                        <div class="input-group">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="newsletter" class="styled-checkbox">
+                                <label for="newsletter">Subscribe to newsletter</label>
+                            </div>
+
+                             <div class="checkbox-group">
+                                <input type="checkbox" id="terms" class="styled-checkbox">
+                                <label for="terms">I agree to the terms and conditions</label>
+                            </div>
+                        </div>
+                    </div>
+                  </div>
+
+                  <!--message-->
+                  <div class="input-group">
+                    <label for="message">Message</label>
+                    <div class="textarea-container">
+                        <textarea name="message" id="message" class="styled-textarea" placeholder="Enter your message here..."></textarea>
+                    </div>
+                  </div>
+
+                  <!--Date-->
+                  <div class="input-group">
+                    <label for="date">Date</label>
+                   <input type="date" id="date" class="styled-input">
+                  </div>
+
+                  <!--range slider-->
+                  <div class="input-group">
+                    <label for="range">Range Slider</label>
+                    <input type="range" id="range" min="0" max="100" value="50" style="width: 100%; accent-color: #667eea;">
+                  </div>
+
+                </div>
+            </section>
+    </div>
+</body>
+</html>
